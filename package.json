@@ -89,9 +89,8 @@
     "prefixtures:update": "playwright install chromium",
     "prepack": "npm run build",
     "prepare": "git config core.hooksPath .githooks || true",
-    "pretest:fixture": "playwright install chromium firefox",
     "test": "npm run test:fixture && npm run test:pack",
-    "test:fixture": "vitest run --config vitest.browser.config.ts --coverage",
+    "test:fixture": "node scripts/test-fixtures.mjs",
     "test:pack": "kurkle-check-package",
     "typecheck": "tsc -p types/tests/ && tsc --noEmit -p tsconfig.tooling.json",
     "typecheck:docs": "astro check"
