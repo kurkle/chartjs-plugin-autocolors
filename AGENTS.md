@@ -3,6 +3,7 @@
 ## Commits and pull requests
 
 - Commits follow Conventional Commits. `fix`, `feat` and `perf` publish a release: use them only when the published package changes (`dist`, the shipped type declarations, or a `package.json` field that affects users, such as `peerDependencies`, `dependencies`, `exports` or the `main`, `module` and `types` entry points; a `devDependencies` or `scripts` change counts only when it changes what is published), otherwise `test`, `docs`, `chore`, `refactor`, `ci`.
+- A revert follows the same rule. A header starting with `revert:` (or `Revert`) together with git's `This reverts commit <sha>.` body line can publish a patch release, whatever was reverted, so use that pair only when the revert changes the published package. Otherwise write `chore: revert <what>` and delete that line.
 - Every commit message reaches the default branch and is a release trigger of its own: no "address review" commits, amend instead.
 - Never write a bare `#123` in a commit body, because it links and notifies from every commit that carries it; write the full URL. `Closes #123` goes in the pull request body only.
 - The package is 0.x: a breaking change is allowed in a minor release and is described in the commit body and the pull request. Never add a `BREAKING CHANGE` footer, which would publish 1.0.0, or `!`, which the hook accepts but the release analyzer cannot parse, so nothing is released.
