@@ -24,7 +24,7 @@
     "cookie": "^2.0.1",
     "playwright": "^1.63.0",
     "png-to-ico": "^3.0.2",
-    "rollup": "^4.21.2",
+    "rollup": "5.2.1",
     "semantic-release": "^26.0.3",
     "sharp": "^0.35.4",
     "typescript": "^6.0.3",
