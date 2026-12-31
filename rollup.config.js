@@ -21,6 +21,7 @@ const commonOutputOptions = {
   indent: false,
   name,
   sourcemap: true,
+  sourcemapScopes: false,
 }
 
 export default [
